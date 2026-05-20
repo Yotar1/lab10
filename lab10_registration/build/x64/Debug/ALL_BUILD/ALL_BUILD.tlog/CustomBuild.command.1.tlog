@@ -1,0 +1,10 @@
+^C:\USERS\DARKY\LAB7\LAB10_REGISTRATION\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/darky/lab7/lab10_registration -BC:/Users/darky/lab7/lab10_registration/build --check-stamp-file C:/Users/darky/lab7/lab10_registration/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

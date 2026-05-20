@@ -1,0 +1,3 @@
+C:/Users/darky/lab7/lab10_registration/build/CMakeFiles/lab10_registration.dir
+C:/Users/darky/lab7/lab10_registration/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/darky/lab7/lab10_registration/build/CMakeFiles/ZERO_CHECK.dir
